@@ -1,0 +1,134 @@
+.educationLeftWrapper {
+    margin-right: 24px;
+}
+
+.educationInfoWrapper {
+    margin-top: 10px;
+    min-width: 0;
+    flex: 1;
+}
+
+.educationContainer {
+    margin-bottom: 32px;
+}
+
+.educationDate {
+    font-size: 0.8rem;
+    margin-bottom: 0;
+    font-weight: 600;
+    color: var(--bright-blue-text);
+}
+
+.educationTextWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* University name and location */
+.educationHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    width: 100%;
+}
+
+.educationInstitution {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    background: -webkit-linear-gradient(#ffffff, var(--bright-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* City and state aligned to the right */
+.educationLocation {
+    margin: 0 0 0 auto;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--bright-blue-text);
+    text-align: right;
+}
+
+.educationDegree {
+    margin-top: 2px;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+/* Coursework and awards */
+.educationSection {
+    margin-top: 10px;
+}
+
+.educationSectionTitle {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--bright-blue-text);
+}
+
+/* University logos - same dimensions as Experience */
+.schoolLogoWrapper {
+    width: 150px;
+    height: 150px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.schoolLogo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+/* Mobile - matching Experience.css */
+@media (max-width: 480px) {
+    .educationLeftWrapper {
+        margin-right: 8px;
+    }
+
+    .educationContainer {
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        margin: 0 0 24px;
+    }
+
+    .educationInfoWrapper {
+        margin-top: 10px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .educationDate {
+        font-size: 10px;
+        width: max-content;
+    }
+
+    .educationInstitution {
+        font-size: 16px;
+    }
+
+    .educationDegree {
+        font-size: 14px;
+    }
+
+    .educationLocation {
+        font-size: 11px;
+    }
+
+    .educationGpa {
+        font-size: 14px;
+    }
+
+    .schoolLogoWrapper {
+        width: 100px;
+        height: 100px;
+    }
+}
