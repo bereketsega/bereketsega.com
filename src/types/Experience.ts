@@ -2,7 +2,7 @@
  * Experience type
  */
 export interface ExperienceType {
-    id: string;
+    id?: string;
     position: string;
     company: string;
     companyWebsite: string;

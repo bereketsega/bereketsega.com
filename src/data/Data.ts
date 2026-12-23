@@ -1,10 +1,12 @@
 import { AboutType } from '../types/About';
 import { ExperienceType } from '../types/Experience';
+import { EducationType } from '../types/Education';
 import { ProjectType, ProjectStatus } from '../types/Project';
 import { SKILLCATEGORY, SkillType } from '../types/Skill';
 import * as SolidIcons from '@fortawesome/free-solid-svg-icons';
 import * as BrandIcons from '@fortawesome/free-brands-svg-icons';
 import { ContactType } from '../types/Contact';
+import { addIdToObjects } from '../utils/DataProcessor';
 
 /**
  * About Data
@@ -20,9 +22,19 @@ export const about: AboutType = {
 /**
  * Experience Data
  */
-export const experiences: ExperienceType[] = [
+export let experiences: ExperienceType[] = [
     {
-        id: '1',
+        position: 'Software Engineer',
+        company: 'Northrop Grumman',
+        companyWebsite: 'https://www.northropgrumman.com/',
+        companyLogo: './assets/NGLogo.png',
+        description:
+            'Contributed to training 3+ Synthetic Aperture Radar (SAR) target recognition classifiers, developing Python-based data augmentation and preprocessing pipelines to improve model robustness. Evaluated performance using ROC and threshold curve analysis, while collaborating with engineers on code reviews and merge validation to enhance training reliability.',
+        tools: ['C++', 'Radar Image Processing', 'Python', 'Git', 'CNN'],
+        startDate: 'JUNE 2023',
+        endDate: 'APR 2024',
+    },
+    {
         position: 'Junior Software Developer',
         company: 'SecurEd Inc.',
         companyWebsite: 'https://www.secured.team/',
@@ -31,10 +43,9 @@ export const experiences: ExperienceType[] = [
             'Maintained CLARK, a cybersecurity education curriculum platform utilized by over 10,000 users. Developed a high-quality, robust production code in an agile environment. Worked with the project manager to implement new features.',
         tools: ['Angular', 'TypeScript', 'Node', 'MongoDB', 'CircleCI'],
         startDate: 'JUNE 2023',
-        endDate: 'PRESENT',
+        endDate: 'APR 2024',
     },
     {
-        id: '2',
         position: 'Mathematics Tutor',
         company: 'Towson University',
         companyWebsite: 'https://towson.edu/',
@@ -51,7 +62,6 @@ export const experiences: ExperienceType[] = [
         endDate: 'AUG 2023',
     },
     {
-        id: '3',
         position: 'Junior Software Developer Intern',
         company: 'SecurEd Inc.',
         companyWebsite: 'https://www.secured.team/',
@@ -61,6 +71,47 @@ export const experiences: ExperienceType[] = [
         tools: ['Angular', 'TypeScript', 'Node', 'Figma', 'Sass'],
         startDate: 'JAN 2023',
         endDate: 'MAY 2023',
+    },
+];
+
+// Append ID to each object
+experiences = addIdToObjects(experiences) as unknown as ExperienceType[];
+
+export let educations: EducationType[] = [
+    {
+        institution: 'University of Texas',
+        city: 'Austin',
+        state: 'TX',
+        degree: 'Master of Science in Artificial Intelligence',
+        gpa: 3.8,
+        courses: [
+            'Machine Learning',
+            'Natural Language Processing',
+            'Deep Learning',
+            'Optimization',
+        ],
+        awardsOrEvolvements: [],
+        startDate: 'Sep 2025',
+        endDate: 'May 2027',
+    },
+    {
+        institution: 'Towson University',
+        city: 'Towson',
+        state: 'MD',
+        degree: 'Bachelor of Science in Computer Science',
+        gpa: 3.8,
+        courses: [
+            'Data Structures and Algorithms',
+            'Software Engineering',
+            'Database Systems',
+        ],
+        awardsOrEvolvements: [
+            "5x Dean's List",
+            'BGE Scholars Program',
+            'Software Engineering Club',
+        ],
+        startDate: 'Sep 2020',
+        endDate: 'Dec 2023',
     },
 ];
 
